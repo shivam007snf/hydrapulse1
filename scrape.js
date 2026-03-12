@@ -1,0 +1,1 @@
+const puppeteer = require('puppeteer'); (async () = const browser = await puppeteer.launch(); const page = await browser.newPage(); await page.goto('http://localhost:5175'); await page.waitForTimeout(2000); const content = await page.content(); console.log(content); await browser.close(); })();  
